@@ -145,7 +145,7 @@ const Profile = () => {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+    <div className="app-container max-w-6xl py-10 space-y-8">
       
       {/* Profile Header Card */}
       <div className="bg-white border border-slate-100 rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">

@@ -55,7 +55,7 @@ const Home = () => {
       
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-b from-brand-50/60 via-white to-slate-50 pt-10 pb-16 sm:pb-24 border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="app-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
             {/* Left Copy */}
@@ -164,7 +164,7 @@ const Home = () => {
       </section>
 
       {/* Featured Categories Carousel / Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="app-container">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8">
           <div>
             <span className="text-xs font-bold text-brand-600 uppercase tracking-wider">Curated Collections</span>
@@ -181,7 +181,7 @@ const Home = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
           {categories.map((cat) => (
             <Link
               key={cat.id}
@@ -208,7 +208,7 @@ const Home = () => {
       </section>
 
       {/* Featured Products Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="app-container">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8">
           <div>
             <span className="text-xs font-bold text-brand-600 uppercase tracking-wider">Top Picks</span>
@@ -226,8 +226,8 @@ const Home = () => {
         </div>
 
         {loading ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-6">
+            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
               <div key={n} className="bg-white border border-slate-100 rounded-2xl p-4 animate-pulse space-y-4">
                 <div className="aspect-square bg-slate-100 rounded-xl"></div>
                 <div className="h-4 bg-slate-100 rounded w-1/3"></div>
@@ -237,7 +237,7 @@ const Home = () => {
             ))}
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-6">
             {featuredProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -246,22 +246,22 @@ const Home = () => {
       </section>
 
       {/* Special Promotional Banner */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-slate-900 via-brand-950 to-slate-900 text-white p-8 sm:p-12 shadow-xl border border-slate-800">
-          <div className="max-w-xl space-y-4 relative z-10">
+      <section className="app-container">
+        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-slate-900 via-brand-950 to-slate-900 text-white p-8 sm:p-14 shadow-xl border border-slate-800">
+          <div className="max-w-2xl space-y-4 relative z-10">
             <span className="inline-flex items-center gap-1.5 bg-amber-400 text-slate-950 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
               <Tag size={13} /> Limited Time Showcase
             </span>
-            <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-white leading-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight">
               Upgrade Your Tech & Style. Get Up to 25% Off.
             </h2>
-            <p className="text-sm text-slate-300 leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
               Experience audiophile wireless sound, smart titanium wearables, and handcrafted calfskin jackets with complimentary nationwide express delivery.
             </p>
             <div className="pt-2">
               <Link
                 to="/products?sort=popularity"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-white text-slate-900 hover:bg-brand-50 font-bold rounded-xl text-sm transition-all shadow-md"
+                className="inline-flex items-center gap-2 px-7 py-4 bg-white text-slate-900 hover:bg-brand-50 font-bold rounded-xl text-sm transition-all shadow-md"
               >
                 <span>Shop Best-Sellers</span>
                 <ArrowRight size={16} />
@@ -272,7 +272,7 @@ const Home = () => {
       </section>
 
       {/* Trust & Guarantee Perks */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="app-container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm hover:shadow transition-shadow space-y-2">
             <div className="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center">
@@ -307,7 +307,7 @@ const Home = () => {
       </section>
 
       {/* Newsletter Signup */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="app-container">
         <div className="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 sm:p-12 text-center max-w-3xl mx-auto space-y-4">
           <span className="text-xs font-bold text-brand-600 uppercase tracking-wider">Stay Connected</span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900">

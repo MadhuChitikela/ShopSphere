@@ -57,7 +57,7 @@ const AdminDashboard = () => {
       <AdminSidebar />
 
       {/* Main Content Area */}
-      <main className="flex-1 p-6 sm:p-10 space-y-8 overflow-y-auto max-w-7xl">
+      <main className="flex-1 p-6 sm:p-10 space-y-8 overflow-y-auto w-full">
         
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-slate-200 gap-4">

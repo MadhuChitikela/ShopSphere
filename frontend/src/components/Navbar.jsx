@@ -62,8 +62,8 @@ const Navbar = () => {
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
       {/* Top micro-bar */}
-      <div className="bg-slate-900 text-slate-300 text-xs py-1.5 px-4 hidden sm:block">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <div className="bg-slate-900 text-slate-300 text-xs py-1.5 hidden sm:block">
+        <div className="app-container flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="flex h-2 w-2 relative">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -83,7 +83,7 @@ const Navbar = () => {
       </div>
 
       {/* Main Navigation */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="app-container">
         <div className="flex items-center justify-between h-20 gap-4">
           
           {/* Brand Logo */}
@@ -148,7 +148,7 @@ const Navbar = () => {
           </div>
 
           {/* Search Bar */}
-          <form onSubmit={handleSearchSubmit} className="flex-1 max-w-lg hidden md:block">
+          <form onSubmit={handleSearchSubmit} className="flex-1 max-w-2xl xl:max-w-3xl 2xl:max-w-4xl hidden md:block mx-4 lg:mx-8">
             <div className="relative">
               <input
                 type="text"

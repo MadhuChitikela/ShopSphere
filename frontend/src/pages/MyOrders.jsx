@@ -47,7 +47,7 @@ const MyOrders = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+    <div className="app-container py-10 space-y-8">
       
       {/* Title */}
       <div className="border-b border-slate-100 pb-4">

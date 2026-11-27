@@ -54,7 +54,7 @@ const OrderDetails = () => {
 
   if (loading) {
     return (
-      <div className="max-w-4xl mx-auto px-4 py-20 text-center">
+      <div className="app-container py-20 text-center">
         <div className="w-10 h-10 border-4 border-brand-200 border-t-brand-600 rounded-full animate-spin mx-auto mb-3"></div>
         <p className="text-xs text-slate-500 font-semibold">Loading order details...</p>
       </div>
@@ -63,7 +63,7 @@ const OrderDetails = () => {
 
   if (!order) {
     return (
-      <div className="max-w-4xl mx-auto px-4 py-20 text-center space-y-4">
+      <div className="app-container py-20 text-center space-y-4">
         <AlertTriangle size={48} className="text-amber-500 mx-auto" />
         <h2 className="text-xl font-bold text-slate-800">Order Not Found</h2>
         <Link to="/my-orders" className="text-xs font-bold text-brand-600 hover:underline">
@@ -83,7 +83,7 @@ const OrderDetails = () => {
   const canCancel = order.status === 'pending' || order.status === 'confirmed';
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8 print:p-0 print:m-0">
+    <div className="app-container max-w-6xl py-10 space-y-8 print:p-0 print:m-0">
       
       {/* Back button & Action Bar */}
       <div className="flex items-center justify-between print:hidden">

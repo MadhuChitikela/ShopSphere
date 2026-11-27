@@ -102,7 +102,7 @@ const AdminOrders = () => {
     <div className="flex min-h-screen bg-slate-50">
       <AdminSidebar />
 
-      <main className="flex-1 p-6 sm:p-10 space-y-6 overflow-y-auto max-w-7xl">
+      <main className="flex-1 p-6 sm:p-10 space-y-6 overflow-y-auto w-full">
         
         {/* Header Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-slate-200 gap-4">

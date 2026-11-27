@@ -111,7 +111,7 @@ const ProductListing = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div className="app-container py-8">
       
       {/* Header Bar */}
       <div className="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-slate-100 gap-4">
@@ -314,8 +314,8 @@ const ProductListing = () => {
         {/* Product Grid Area */}
         <div className="lg:col-span-3 space-y-8">
           {loading ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-              {[1, 2, 3, 4, 5, 6].map((n) => (
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-4 gap-6">
+              {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
                 <div key={n} className="bg-white border border-slate-100 rounded-2xl p-4 animate-pulse space-y-4">
                   <div className="aspect-square bg-slate-100 rounded-xl"></div>
                   <div className="h-4 bg-slate-100 rounded w-1/3"></div>
@@ -342,7 +342,7 @@ const ProductListing = () => {
             </div>
           ) : (
             <>
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-4 gap-6">
                 {products.map((product) => (
                   <ProductCard key={product.id} product={product} />
                 ))}

@@ -187,7 +187,7 @@ const Checkout = () => {
 
   if (loading) {
     return (
-      <div className="max-w-7xl mx-auto px-4 py-20 text-center">
+      <div className="app-container py-20 text-center">
         <div className="w-10 h-10 border-4 border-brand-200 border-t-brand-600 rounded-full animate-spin mx-auto mb-3"></div>
         <p className="text-xs text-slate-500 font-semibold">Loading checkout details...</p>
       </div>
@@ -195,7 +195,7 @@ const Checkout = () => {
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+    <div className="app-container py-10 space-y-8">
       
       {/* Title */}
       <div className="border-b border-slate-100 pb-4">

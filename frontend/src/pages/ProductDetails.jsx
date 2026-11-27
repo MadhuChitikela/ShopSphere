@@ -67,7 +67,7 @@ const ProductDetails = () => {
 
   if (loading) {
     return (
-      <div className="max-w-7xl mx-auto px-4 py-16 text-center">
+      <div className="app-container py-16 text-center">
         <div className="w-12 h-12 border-4 border-brand-200 border-t-brand-600 rounded-full animate-spin mx-auto mb-4"></div>
         <p className="text-xs font-semibold text-slate-500">Loading product experience...</p>
       </div>
@@ -76,7 +76,7 @@ const ProductDetails = () => {
 
   if (!product) {
     return (
-      <div className="max-w-7xl mx-auto px-4 py-16 text-center space-y-4">
+      <div className="app-container py-16 text-center space-y-4">
         <AlertCircle size={48} className="text-rose-500 mx-auto" />
         <h2 className="text-2xl font-bold text-slate-800">Product Not Found</h2>
         <p className="text-xs text-slate-500">The requested product could not be located in our catalog.</p>
@@ -147,7 +147,7 @@ const ProductDetails = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+    <div className="app-container py-8 space-y-12">
       
       {/* Breadcrumbs */}
       <nav className="flex items-center gap-2 text-xs text-slate-400">
